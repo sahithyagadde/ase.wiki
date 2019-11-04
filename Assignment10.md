@@ -11,16 +11,17 @@ Procedure:
 
 Screenshots:
 
- 
+ ![](https://github.com/sahithyagadde/ase/blob/master/Screenshots10/Screen%20Shot%202019-11-02%20at%209.28.40%20PM.png)
 
 This is the screenshot of the commands which we are running in the terminal in order to deploy the application into Heroku.
 
- 
+![](https://github.com/sahithyagadde/ase/blob/master/Screenshots10/Screen%20Shot%202019-11-02%20at%209.32.12%20PM.png)
+
+![](https://github.com/sahithyagadde/ase/blob/master/Screenshots10/Screen%20Shot%202019-11-02%20at%209.33.05%20PM.png)
+
+![](https://github.com/sahithyagadde/ase/blob/master/Screenshots10/Screen%20Shot%202019-11-02%20at%209.34.08%20PM.png)
 
  
-
- 
-
 These are the screenshots of the application deployed in Heroku.
 
 Application Link: https://ase10.herokuapp.com/RegistrationnPage
